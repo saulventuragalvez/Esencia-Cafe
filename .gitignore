@@ -1,0 +1,35 @@
+# 1. Ignorar TODO en la raíz (incluye wp-admin, wp-includes y archivos .php sueltos)
+/*
+
+# 2. Permitir el propio .gitignore
+!.gitignore
+
+# 3. Abrir camino a wp-content
+!/wp-content/
+/wp-content/*
+
+# 4. Abrir camino a las carpetas de themes y plugins
+!/wp-content/themes/
+!/wp-content/plugins/
+
+# 5. Ignorar todo dentro de esas carpetas para no subir lo que no es nuestro
+/wp-content/themes/*
+/wp-content/plugins/*
+
+# 6. EXCEPCIONES: Tus carpetas específicas (Las que están en verde en tu imagen)
+!/wp-content/themes/esenciacafe/
+!/wp-content/plugins/esenciacafe-post-types/
+
+# 7. Bloquear carpetas de backups y basura que se ven en tu imagen
+/wp-content/wpvivid*
+/wp-content/upgrade/
+/wp-content/cache/
+/wp-content/languages/
+/wp-content/litespeed/
+
+# 8. Archivos de sistema y logs
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+error_log
